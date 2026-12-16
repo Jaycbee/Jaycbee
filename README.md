@@ -40,6 +40,8 @@ Here are a list of organizations I have been involved in:
 * [Proofs That Compile (2026 -)](https://github.com/Proofs-That-Compile)
 * [FTC-10391 (2021 - 2024)](https://github.com/FTC-10391)
 
+Things not made by me that I think one should read:
+*[Computer Programming as an Art by Knuth](https://www.cs.tufts.edu/~nr/cs257/archive/don-knuth/as-an-art.pdf)
 
 ---
 
