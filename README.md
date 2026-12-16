@@ -24,7 +24,7 @@
 </table>
 -->
 
-Hello, I am third year university student studying computer engineering and mathematics. I started programming at a young age but have grown in interesting directions. I am currently focused on theoretical computer science and scientific computing. 
+Hello, I am third year university student studying computer engineering and mathematics. I started programming at a young age but have grown in interesting directions. I am currently focused on theoretical computer science and scientific computing. Recently formal methods too.
 
 
 Here are a list of projects I want to highlight:
