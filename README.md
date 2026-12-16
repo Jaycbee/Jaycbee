@@ -29,7 +29,7 @@ Hello, I am third year university student studying computer engineering and math
 
 Here are a few projects I want to highlight:
 
-* [FPGA Cellular Automata](https://github.com/Jaycbee/FPGA-Cellular-Automata) 
+* [FPGA Cellular Automata on Basys 3](https://github.com/Jaycbee/FPGA-Cellular-Automata) 
 * [An Expression Parser with error checking](https://github.com/Jaycbee/Precedence-Climbing)
 * [A LED lightshow on ARM Cortex](https://github.com/JakeAtwood24/naughty-or-nice)
 * [Constrained Delaunay Triangulation](https://github.com/Jaycbee/CDT-old)
