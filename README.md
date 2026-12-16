@@ -27,7 +27,7 @@
 Hello, I am third year university student studying computer engineering and mathematics. I started programming at a young age but have grown in interesting directions. I am currently focused on theoretical computer science and scientific computing. Recently formal methods too.
 
 
-Here are a list of projects I want to highlight:
+Here are a few projects I want to highlight:
 
 * [An Expression Parser with error checking](https://github.com/Jaycbee/Precedence-Climbing)
 * [A LED lightshow on ARM Cortex](https://github.com/JakeAtwood24/naughty-or-nice)
