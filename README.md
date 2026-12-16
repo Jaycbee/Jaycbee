@@ -24,7 +24,14 @@
 </table>
 -->
 
+Hello, I am third year university student studying computer engineering and mathematics. I started programming at a young age but have grown in interesting directions. I am currently focused on theoretical computer science and scientific computing. 
 
+
+Here are a list of projects I want to highlight:
+
+* 1
+* 2
+* 
 
 <div align = "center">
    <img src="https://skillicons.dev/icons?i=lua,java,cpp,rust,figma" />
