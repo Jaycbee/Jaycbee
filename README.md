@@ -30,7 +30,7 @@ Hello, I am third year university student studying computer engineering and math
 Here are a list of projects I want to highlight:
 
 * [An Expression Parser with error checking](https://github.com/Jaycbee/Precedence-Climbing)
-* 2
+* [My IB Extended Essay Project](https://github.com/Jaycbee/PCG_Comparison)
 
 
 ---
