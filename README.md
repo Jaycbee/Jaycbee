@@ -31,7 +31,6 @@ Here are a few projects I want to highlight:
 
 * [FPGA Cellular Automata on Basys 3](https://github.com/Jaycbee/FPGA-Cellular-Automata) 
 * [An Expression Parser with error checking](https://github.com/Jaycbee/Precedence-Climbing)
-* [A LED lightshow on ARM Cortex](https://github.com/JakeAtwood24/naughty-or-nice)
 * [Constrained Delaunay Triangulation](https://github.com/Jaycbee/CDT-old)
 * [My IB Extended Essay Project](https://github.com/Jaycbee/PCG_Comparison)
 
