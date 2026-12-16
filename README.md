@@ -34,6 +34,11 @@ Here are a list of projects I want to highlight:
 * [My IB Extended Essay Project](https://github.com/Jaycbee/PCG_Comparison)
 
 
+Here are a list of organizations I have been involved in: 
+* [Proofs That Compile (2026 -)](https://github.com/Proofs-That-Compile)
+* [FTC-10391 (2021 - 2024)](https://github.com/FTC-10391)
+
+
 ---
 
 <div align = "center">
