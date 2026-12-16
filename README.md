@@ -29,7 +29,7 @@ Hello, I am third year university student studying computer engineering and math
 
 Here are a list of projects I want to highlight:
 
-* 1
+* [An Expression Parser with error checking](https://github.com/Jaycbee/Precedence-Climbing)
 * 2
 * 
 
