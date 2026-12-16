@@ -31,6 +31,7 @@ Here are a list of projects I want to highlight:
 
 * [An Expression Parser with error checking](https://github.com/Jaycbee/Precedence-Climbing)
 * [A LED lightshow on ARM Cortex](https://github.com/JakeAtwood24/naughty-or-nice)
+* [A Constrained Delaunay Triangulation Implementation](https://github.com/Jaycbee/CDT-old)
 * [My IB Extended Essay Project](https://github.com/Jaycbee/PCG_Comparison)
 
 
