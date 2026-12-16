@@ -43,7 +43,7 @@ Here are a list of organizations I have been involved in:
 ---
 
 <div align = "center">
-   <img src="https://skillicons.dev/icons?i=lua,java,cpp,rust,figma" />
+   <img src="https://skillicons.dev/icons?i=lean4,lua,java,cpp,rust,figma" />
 </div>
 
 <!--
