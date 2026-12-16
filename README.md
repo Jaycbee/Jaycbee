@@ -31,7 +31,9 @@ Here are a list of projects I want to highlight:
 
 * [An Expression Parser with error checking](https://github.com/Jaycbee/Precedence-Climbing)
 * 2
-* 
+
+
+---
 
 <div align = "center">
    <img src="https://skillicons.dev/icons?i=lua,java,cpp,rust,figma" />
